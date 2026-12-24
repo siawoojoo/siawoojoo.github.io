@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siawoojoo.github.io/clearpolicydesk/sitemap.xml
